@@ -136,8 +136,9 @@ img {
 
 .brand-mark {
   font-size: 1rem;
-  font-weight: 700;
-  letter-spacing: -0.03em;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
   color: var(--ink-primary);
   margin-right: 6px;
 }
@@ -228,10 +229,11 @@ img {
 
 .avatar-wrap {
   position: relative;
-  display: inline-flex;
+  display: flex;
   align-items: center;
   justify-content: center;
-  margin-bottom: 10px;
+  width: fit-content;
+  margin: 0 auto 10px;
 }
 
 .avatar-circle {
