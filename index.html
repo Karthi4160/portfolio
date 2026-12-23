@@ -14,7 +14,7 @@
     href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="styles.css?v=2" />
+  <link rel="stylesheet" href="styles.css?v=3" />
 </head>
 <body>
   <!-- Hero + Header Band -->
@@ -22,9 +22,15 @@
     <div class="container">
       <nav class="topbar" aria-label="Primary navigation">
         <div class="topbar-left">
-          <span class="email-text" id="email-text">karthi14700@gmail.com</span>
-          <button type="button" class="pill-btn pill-white" id="copy-email-btn" aria-label="Copy email address">
-            Copy
+          <a href="#top" class="brand-mark" id="top">Karthick S</a>
+          <button
+            type="button"
+            class="pill-btn pill-white"
+            id="copy-email-btn"
+            data-email="karthi14700@gmail.com"
+            aria-label="Copy email address"
+          >
+            Copy Email
           </button>
           <a
             href="Karthick_S_Resume.pdf"
@@ -37,23 +43,27 @@
           </a>
         </div>
         <div class="topbar-right">
+          <a href="#skills">Skills</a>
+          <span class="sep" aria-hidden="true">/</span>
+          <a href="#projects">Work</a>
+          <span class="sep" aria-hidden="true">/</span>
+          <a href="#education">Education</a>
+          <span class="sep" aria-hidden="true">/</span>
           <a href="https://linkedin.com/in/karthi4160" target="_blank" rel="noopener noreferrer">LinkedIn</a>
           <span class="sep" aria-hidden="true">/</span>
           <a href="https://github.com/Karthi4160" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <span class="sep" aria-hidden="true">/</span>
-          <a href="#projects">Work</a>
         </div>
       </nav>
 
       <div class="hero-content">
         <div class="avatar-wrap">
-          <div class="avatar-circle" style="width:112px;height:112px;border-radius:50%;overflow:hidden;">
+          <div class="avatar-circle" style="width:116px;height:116px;border-radius:50%;overflow:hidden;">
             <img
               src="photo.jpeg"
               alt="Karthick S"
               class="avatar-img"
-              width="112"
-              height="112"
+              width="116"
+              height="116"
               style="width:100%;height:100%;object-fit:cover;object-position:center 20%;filter:grayscale(100%) contrast(1.06);"
             />
           </div>
@@ -77,6 +87,9 @@
               <path d="M7 17L17 7" />
               <path d="M7 7h10v10" />
             </svg>
+          </a>
+          <a href="#contact" class="pill-btn pill-white pill-bordered" id="contact-cta-btn">
+            Get in Touch
           </a>
         </div>
       </div>
@@ -160,11 +173,82 @@
       </div>
     </section>
 
-    <!-- Selected Work & Experience -->
-    <section class="band band-work" id="projects" aria-labelledby="projects-heading">
+    <!-- Dedicated Skills Section -->
+    <section class="band band-white" id="skills" aria-labelledby="skills-heading">
       <div class="container">
         <div class="divider-with-pill divider-top">
-          <span class="pill-badge pill-tilt-right">Selected Work</span>
+          <span class="pill-badge pill-tilt-right">Skills &amp; Stack</span>
+        </div>
+
+        <h2 class="section-title" id="skills-heading">
+          Tools and <span class="muted-word">technologies</span> I work with.
+        </h2>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <h3>Programming Languages</h3>
+            <div class="chip-row">
+              <span class="chip">Java</span>
+              <span class="chip">C</span>
+              <span class="chip">Python</span>
+              <span class="chip">JavaScript</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <h3>Frontend</h3>
+            <div class="chip-row">
+              <span class="chip">HTML5</span>
+              <span class="chip">CSS3</span>
+              <span class="chip">React.js</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <h3>Backend</h3>
+            <div class="chip-row">
+              <span class="chip">Node.js</span>
+              <span class="chip">Express.js</span>
+              <span class="chip">REST APIs</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <h3>Databases</h3>
+            <div class="chip-row">
+              <span class="chip">MySQL</span>
+              <span class="chip">MongoDB</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <h3>Design</h3>
+            <div class="chip-row">
+              <span class="chip">Figma</span>
+              <span class="chip">Adobe Photoshop</span>
+              <span class="chip">UI/UX Design</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <h3>Tools &amp; Core</h3>
+            <div class="chip-row">
+              <span class="chip">Git</span>
+              <span class="chip">GitHub</span>
+              <span class="chip">VS Code</span>
+              <span class="chip">DSA</span>
+              <span class="chip">Problem Solving</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Work & Experience -->
+    <section class="band band-light" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="divider-with-pill divider-top">
+          <span class="pill-badge">Selected Work</span>
         </div>
 
         <h2 class="section-title" id="projects-heading">
@@ -223,54 +307,83 @@
       </div>
     </section>
 
-    <!-- Background: Education, Certifications & Stats -->
-    <section class="band band-about" id="about" aria-labelledby="about-heading">
+    <!-- Dedicated Education Section -->
+    <section class="band band-white" id="education" aria-labelledby="education-heading">
       <div class="container">
         <div class="divider-with-pill divider-top">
-          <span class="pill-badge">Background</span>
+          <span class="pill-badge pill-tilt-right">Education</span>
         </div>
 
-        <div class="about-grid">
-          <div class="about-col">
-            <h2 class="col-heading" id="about-heading">Education</h2>
-            <ul class="clean-list">
-              <li>
-                <div class="list-top">
-                  <strong>B.E. in Computer Science &amp; Engineering</strong>
-                  <span class="muted">2025 – Present</span>
-                </div>
-                <p>KPR Institute of Engineering and Technology · CGPA: 7.2 (up to 5th Sem)</p>
-              </li>
-              <li>
-                <div class="list-top">
-                  <strong>Diploma in Computer Science Engineering</strong>
-                  <span class="muted">2022 – 2025</span>
-                </div>
-                <p>MSPVL Polytechnic College · 88%</p>
-              </li>
-            </ul>
-          </div>
+        <h2 class="section-title" id="education-heading">
+          Academic <span class="muted-word">background</span>.
+        </h2>
 
-          <div class="about-col">
-            <h2 class="col-heading">Certifications &amp; CP</h2>
-            <ul class="clean-list">
-              <li>
-                <strong>Unlox Edge — Web Development</strong>
-                <p>Unlox x Outpro India · Oct 2026</p>
-              </li>
-              <li>
-                <strong>Intermediate Graphic Design (Figma &amp; Photoshop)</strong>
-                <p>MCube Infotech · Aug 2024</p>
-              </li>
-              <li>
-                <strong>HTML, CSS, and JavaScript</strong>
-                <p>Infosys Springboard</p>
-              </li>
-              <li>
-                <strong>150+ Problems Solved</strong>
-                <p>LeetCode &amp; Codewars · Arrays, strings &amp; problem-solving patterns</p>
-              </li>
-            </ul>
+        <div class="edu-grid">
+          <article class="edu-card">
+            <div class="edu-top">
+              <span class="edu-period">2025 – Present</span>
+              <span class="edu-score">CGPA: 7.2</span>
+            </div>
+            <h3>B.E. in Computer Science &amp; Engineering</h3>
+            <p class="edu-school">KPR Institute of Engineering and Technology</p>
+            <p class="edu-note">Up to 5th Semester</p>
+          </article>
+
+          <article class="edu-card">
+            <div class="edu-top">
+              <span class="edu-period">2022 – 2025</span>
+              <span class="edu-score">88%</span>
+            </div>
+            <h3>Diploma in Computer Science Engineering</h3>
+            <p class="edu-school">MSPVL Polytechnic College</p>
+            <p class="edu-note">Strong core foundation in programming &amp; CS</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dedicated Certifications Section -->
+    <section class="band band-light" id="certifications" aria-labelledby="certifications-heading">
+      <div class="container">
+        <div class="divider-with-pill divider-top">
+          <span class="pill-badge">Certifications</span>
+        </div>
+
+        <h2 class="section-title" id="certifications-heading">
+          Verified <span class="muted-word">credentials</span> &amp; practice.
+        </h2>
+
+        <div class="cert-grid">
+          <article class="cert-card">
+            <span class="cert-date">Oct 2026</span>
+            <h3>Unlox Edge Certification in Web Development</h3>
+            <p>Unlox x Outpro India · ID: UNXWD-INT-7748</p>
+          </article>
+
+          <article class="cert-card">
+            <span class="cert-date">Aug 2024</span>
+            <h3>Intermediate Graphic Design (Figma &amp; Photoshop)</h3>
+            <p>MCube Infotech · ID: B1082024S2</p>
+          </article>
+
+          <article class="cert-card">
+            <span class="cert-date">Completed</span>
+            <h3>HTML, CSS, and JavaScript</h3>
+            <p>Infosys Springboard</p>
+          </article>
+
+          <article class="cert-card">
+            <span class="cert-date">In Progress</span>
+            <h3>Java Problem Solving Track</h3>
+            <p>CodeChef · Learn Java &amp; Practice Java</p>
+          </article>
+        </div>
+
+        <div class="cp-highlight">
+          <div class="cp-stat">150+</div>
+          <div class="cp-copy">
+            <strong>Problems Solved</strong>
+            <p>LeetCode &amp; Codewars — focusing on arrays, strings, and core problem-solving patterns.</p>
           </div>
         </div>
       </div>
@@ -329,6 +442,6 @@
   </footer>
 
   <div class="toast" id="toast" role="status" aria-live="polite">Email copied to clipboard</div>
-  <script src="script.js"></script>
+  <script src="script.js?v=3"></script>
 </body>
 </html>

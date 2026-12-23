@@ -1,5 +1,4 @@
 const copyBtn = document.getElementById("copy-email-btn");
-const emailText = document.getElementById("email-text");
 const toast = document.getElementById("toast");
 
 let toastTimer = null;
@@ -13,15 +12,15 @@ function showToast(message) {
   }, 2200);
 }
 
-if (copyBtn && emailText) {
+if (copyBtn) {
   copyBtn.addEventListener("click", async () => {
-    const email = emailText.textContent.trim();
+    const email = copyBtn.dataset.email || "karthi14700@gmail.com";
     try {
       await navigator.clipboard.writeText(email);
       copyBtn.textContent = "Copied";
       showToast("Email copied to clipboard");
       setTimeout(() => {
-        copyBtn.textContent = "Copy";
+        copyBtn.textContent = "Copy Email";
       }, 1800);
     } catch {
       showToast(email);
