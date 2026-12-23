@@ -231,7 +231,7 @@ img {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  margin-bottom: 28px;
+  margin-bottom: 10px;
 }
 
 .avatar-circle {
@@ -253,12 +253,16 @@ img {
 }
 
 .hero-greeting {
-  font-size: clamp(1.35rem, 2.2vw, 1.75rem);
-  font-weight: 700;
-  color: var(--ink-primary);
+  font-size: clamp(1.45rem, 2.4vw, 1.85rem);
+  font-weight: 800;
   margin-bottom: 18px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
+  background: linear-gradient(90deg, #171717 0%, #636360 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  display: inline-block;
 }
 
 .hero-title {
