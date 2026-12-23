@@ -253,16 +253,12 @@ img {
 }
 
 .hero-greeting {
-  font-size: 1.05rem;
-  font-weight: 500;
-  color: var(--ink-muted);
-  margin-bottom: 14px;
-  letter-spacing: -0.01em;
-}
-
-.hero-greeting strong {
-  color: var(--ink-primary);
+  font-size: clamp(1.35rem, 2.2vw, 1.75rem);
   font-weight: 700;
+  color: var(--ink-primary);
+  margin-bottom: 18px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
 }
 
 .hero-title {
