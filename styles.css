@@ -140,13 +140,17 @@ img {
   z-index: 3;
 }
 
+.band-auto {
+  min-height: auto;
+  display: block;
+  padding: 88px 0 76px;
+}
+
 .band-contact {
   background-color: var(--surface-white);
-  padding: 96px 0 36px;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
+  padding: 84px 0 28px;
+  min-height: auto;
+  display: block;
   z-index: 1;
 }
 
@@ -551,11 +555,21 @@ img {
 .services-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 28px;
+  gap: 20px;
 }
 
 .service-item {
-  padding: 12px 4px;
+  background: #ffffff;
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-card);
+  padding: 28px 24px;
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.service-item:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-pill);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.06);
 }
 
 .service-item h3 {
