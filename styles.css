@@ -245,6 +245,11 @@ img {
   display: none;
 }
 
+.nav-icon-btn svg {
+  stroke: currentColor;
+}
+
+.topbar-right a.nav-icon-btn:hover,
 .nav-icon-btn:hover {
   background: var(--ink-primary);
   color: #ffffff;
