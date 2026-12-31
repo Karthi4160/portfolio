@@ -83,6 +83,10 @@ img {
   background-color: var(--surface-hero);
   background-image: var(--grain);
   padding: 24px 0 80px;
+  min-height: calc(100vh - 88px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
   border-bottom-left-radius: var(--radius-band);
   border-bottom-right-radius: var(--radius-band);
   z-index: 7;
@@ -91,7 +95,7 @@ img {
 .band-logos {
   background-color: var(--surface-white);
   margin-top: -36px;
-  padding: 68px 0 34px;
+  padding: 64px 0 30px;
   border-bottom-left-radius: var(--radius-band);
   border-bottom-right-radius: var(--radius-band);
   z-index: 6;
@@ -102,7 +106,10 @@ img {
   background-color: var(--surface-light);
   background-image: var(--grain);
   margin-top: -36px;
-  padding: 96px 0 80px;
+  padding: 104px 0 80px;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
   border-bottom-left-radius: var(--radius-band);
   border-bottom-right-radius: var(--radius-band);
   z-index: 5;
@@ -111,7 +118,10 @@ img {
 .band-white {
   background-color: var(--surface-white);
   margin-top: -36px;
-  padding: 92px 0 80px;
+  padding: 104px 0 80px;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
   border-bottom-left-radius: var(--radius-band);
   border-bottom-right-radius: var(--radius-band);
   z-index: 4;
@@ -121,7 +131,10 @@ img {
   background-color: var(--surface-light);
   background-image: var(--grain);
   margin-top: -36px;
-  padding: 92px 0 80px;
+  padding: 104px 0 80px;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
   border-bottom-left-radius: var(--radius-band);
   border-bottom-right-radius: var(--radius-band);
   z-index: 3;
@@ -129,7 +142,11 @@ img {
 
 .band-contact {
   background-color: var(--surface-white);
-  padding: 88px 0 32px;
+  padding: 96px 0 36px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
   z-index: 1;
 }
 
@@ -592,20 +609,32 @@ img {
 }
 
 .chip {
-  font-size: 0.8rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.82rem;
   font-weight: 600;
   color: var(--ink-primary);
   background: #ffffff;
   border: 1px solid var(--border-hairline);
-  padding: 6px 13px;
+  padding: 7px 14px;
   border-radius: var(--radius-pill);
-  transition: background-color 0.18s ease, color 0.18s ease, transform 0.18s ease;
+  transition: background-color 0.18s ease, color 0.18s ease, transform 0.18s ease, border-color 0.18s ease;
+}
+
+.chip img,
+.chip svg {
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
 }
 
 .chip:hover {
   background: var(--ink-primary);
   color: #ffffff;
-  transform: translateY(-1px);
+  border-color: var(--ink-primary);
+  transform: translateY(-2px);
 }
 
 /* Projects */
@@ -917,12 +946,32 @@ img {
   margin-bottom: 28px;
 }
 
-.contact-actions {
+.social-icon-row {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 14px;
+  gap: 16px;
   flex-wrap: wrap;
+}
+
+.social-icon-btn {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  background: var(--surface-hero);
+  border: 1px solid var(--border-hairline);
+  color: var(--ink-primary);
+  display: grid;
+  place-items: center;
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.22s ease, color 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+.social-icon-btn:hover {
+  background: var(--ink-primary);
+  color: #ffffff;
+  border-color: var(--ink-primary);
+  transform: translateY(-4px) scale(1.04);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.14);
 }
 
 .footer-bar {
@@ -934,6 +983,11 @@ img {
   padding-top: 24px;
   font-size: 0.85rem;
   color: var(--ink-muted);
+}
+
+.footer-bar-center {
+  justify-content: center;
+  text-align: center;
 }
 
 /* Toast */
